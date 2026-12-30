@@ -1,6 +1,6 @@
 # madesh1704.github.io
 
-Personal portfolio website of **Madesh** — Civil Engineering student (3rd year) from Tamil Nadu, India, learning structural design and building structural models.
+Personal portfolio website of **Madesh** — Civil Engineering student (3rd year) at Government Polytechnic College, Chekkanurani, Madurai, Tamil Nadu, India, learning structural design and building structural models.
 
 🌐 Live site: https://madesh1704.github.io/
 
